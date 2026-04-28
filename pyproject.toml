@@ -1,0 +1,29 @@
+[project]
+name = "bmi-calculator"
+version = "0.1.0"
+description = "Simple command-line BMI calculator"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [
+  {name = "Your Name"}
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://example.com"
+
+[project.scripts]
+bmi = "bmi_calculator:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["bmi_calculator*"]
+
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+minversion = "7.0"
+addopts = "-ra"
+testpaths = ["tests"]
